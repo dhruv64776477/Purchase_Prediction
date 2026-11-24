@@ -1,0 +1,12 @@
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Ignore generated model files
+models/*.pkl
+models/*.joblib
+
+# Ignore local environment files
+.env
